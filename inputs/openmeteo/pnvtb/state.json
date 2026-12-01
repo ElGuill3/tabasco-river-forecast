@@ -1,6 +1,7 @@
 {
-  "run_label": "2026-11-28",
-  "fingerprint": "7163aed4be0d4a7bc861ceb3607e05836c3520d5a1c168fb6e9a16d1fcc0e923",
-  "fetched_at": "2026-11-28T13:03:49.602716+00:00",
-  "revisions": 0
+  "run_label": "2026-12-01",
+  "fingerprint": "0acf2f78e08619526152c392df451f04ca25f1ed42841c277b935fb5b662e984",
+  "fetched_at": "2026-12-01T02:14:27.843176+00:00",
+  "revisions": 0,
+  "run_label_inferred": true
 }
