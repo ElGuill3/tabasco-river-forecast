@@ -1,0 +1,42 @@
+{
+  "schema": "bdctb-forecast/v2",
+  "station": {
+    "code": "PNVTB",
+    "name": "Pueblo Nuevo"
+  },
+  "issue_time": "2026-12-08T11:00:00-06:00",
+  "generated_at": "2026-12-08T02:05:50.609181+00:00",
+  "model_version": "pnvtb-L65-v1",
+  "mode": "glofas_only",
+  "live_input": null,
+  "forecasts": {
+    "h1": {
+      "q10": 2.3420751307317595,
+      "q50": 3.4235043455964265,
+      "q90": 4.778918229312964,
+      "target_date": "2026-12-09",
+      "distance_to_namo_m": -4.066495654403574,
+      "namo_m": 7.49,
+      "data_kind": "modeled_not_observed"
+    },
+    "h3": {
+      "q10": 2.379519738790115,
+      "q50": 3.7874686247527913,
+      "q90": 5.276625393515966,
+      "target_date": "2026-12-11",
+      "distance_to_namo_m": -3.702531375247209,
+      "namo_m": 7.49,
+      "data_kind": "modeled_not_observed"
+    },
+    "h7": {
+      "q10": 2.5397645318305755,
+      "q50": 4.115527718518411,
+      "q90": 5.632903568455394,
+      "target_date": "2026-12-15",
+      "distance_to_namo_m": -3.374472281481589,
+      "namo_m": 7.49,
+      "data_kind": "modeled_not_observed"
+    }
+  },
+  "disclaimer": "Pronóstico modelado, no es una observación ni un aviso oficial. Consulte el semáforo oficial de IPCET."
+}
