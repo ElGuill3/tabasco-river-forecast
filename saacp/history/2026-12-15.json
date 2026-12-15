@@ -1,0 +1,42 @@
+{
+  "schema": "bdctb-forecast/v2",
+  "station": {
+    "code": "SAACP",
+    "name": "Salto de Agua"
+  },
+  "issue_time": "2026-12-15T11:00:00-06:00",
+  "generated_at": "2026-12-15T12:42:23.715124+00:00",
+  "model_version": "saacp-L65-v1",
+  "mode": "glofas_only",
+  "live_input": null,
+  "forecasts": {
+    "h1": {
+      "q10": 2.6539519180678397,
+      "q50": 4.49088144802595,
+      "q90": 7.591221248794573,
+      "target_date": "2026-12-16",
+      "distance_to_namo_m": -6.499118551974051,
+      "namo_m": 10.99,
+      "data_kind": "modeled_not_observed"
+    },
+    "h3": {
+      "q10": 2.7037253791399873,
+      "q50": 4.137030544381196,
+      "q90": 6.772526742792675,
+      "target_date": "2026-12-18",
+      "distance_to_namo_m": -6.852969455618804,
+      "namo_m": 10.99,
+      "data_kind": "modeled_not_observed"
+    },
+    "h7": {
+      "q10": 2.5987288539614783,
+      "q50": 4.139498079757384,
+      "q90": 4.554316356249185,
+      "target_date": "2026-12-22",
+      "distance_to_namo_m": -6.850501920242616,
+      "namo_m": 10.99,
+      "data_kind": "modeled_not_observed"
+    }
+  },
+  "disclaimer": "Pronóstico modelado, no es una observación ni un aviso oficial. Consulte el semáforo oficial de IPCET."
+}
