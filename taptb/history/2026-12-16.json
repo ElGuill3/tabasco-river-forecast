@@ -1,0 +1,42 @@
+{
+  "schema": "bdctb-forecast/v2",
+  "station": {
+    "code": "TAPTB",
+    "name": "Tapijulapa"
+  },
+  "issue_time": "2026-12-16T11:00:00-06:00",
+  "generated_at": "2026-12-16T17:59:27.392874+00:00",
+  "model_version": "taptb-L65-v1",
+  "mode": "glofas_only",
+  "live_input": null,
+  "forecasts": {
+    "h1": {
+      "q10": 16.83872800764818,
+      "q50": 18.37529473902746,
+      "q90": 19.50869245099875,
+      "target_date": "2026-12-17",
+      "distance_to_namo_m": -6.254705260972539,
+      "namo_m": 24.63,
+      "data_kind": "modeled_not_observed"
+    },
+    "h3": {
+      "q10": 16.263310442886933,
+      "q50": 17.520241180085883,
+      "q90": 18.000456946135532,
+      "target_date": "2026-12-19",
+      "distance_to_namo_m": -7.109758819914116,
+      "namo_m": 24.63,
+      "data_kind": "modeled_not_observed"
+    },
+    "h7": {
+      "q10": 15.745969591079607,
+      "q50": 16.649607574321333,
+      "q90": 17.378928697103834,
+      "target_date": "2026-12-23",
+      "distance_to_namo_m": -7.980392425678666,
+      "namo_m": 24.63,
+      "data_kind": "modeled_not_observed"
+    }
+  },
+  "disclaimer": "Pronóstico modelado, no es una observación ni un aviso oficial. Consulte el semáforo oficial de IPCET."
+}
