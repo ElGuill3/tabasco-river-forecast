@@ -1,0 +1,42 @@
+{
+  "schema": "bdctb-forecast/v2",
+  "station": {
+    "code": "BDCTB",
+    "name": "Boca del Cerro"
+  },
+  "issue_time": "2026-12-21T11:00:00-06:00",
+  "generated_at": "2026-12-21T19:01:55.005893+00:00",
+  "model_version": "bdctb-L1-postaudit-v1",
+  "mode": "glofas_only",
+  "live_input": null,
+  "forecasts": {
+    "h1": {
+      "q10": 12.055909502825713,
+      "q50": 12.885015622821344,
+      "q90": 13.822837490601287,
+      "target_date": "2026-12-22",
+      "distance_to_namo_m": -6.324984377178657,
+      "namo_m": 19.21,
+      "data_kind": "modeled_not_observed"
+    },
+    "h3": {
+      "q10": 12.100166594364984,
+      "q50": 12.78498362784768,
+      "q90": 13.666953252200113,
+      "target_date": "2026-12-24",
+      "distance_to_namo_m": -6.425016372152321,
+      "namo_m": 19.21,
+      "data_kind": "modeled_not_observed"
+    },
+    "h7": {
+      "q10": 12.477395286746198,
+      "q50": 13.74571959302414,
+      "q90": 15.161958931214757,
+      "target_date": "2026-12-28",
+      "distance_to_namo_m": -5.4642804069758615,
+      "namo_m": 19.21,
+      "data_kind": "modeled_not_observed"
+    }
+  },
+  "disclaimer": "Pronóstico modelado, no es una observación ni un aviso oficial. Consulte el semáforo oficial de IPCET."
+}
