@@ -1,0 +1,42 @@
+{
+  "schema": "bdctb-forecast/v2",
+  "station": {
+    "code": "MACTB",
+    "name": "Macuspana"
+  },
+  "issue_time": "2026-12-26T11:00:00-06:00",
+  "generated_at": "2026-12-26T13:13:02.717889+00:00",
+  "model_version": "mactb-L65-v1",
+  "mode": "glofas_only",
+  "live_input": null,
+  "forecasts": {
+    "h1": {
+      "q10": 3.64661587542692,
+      "q50": 6.259422025484174,
+      "q90": 7.787673971648009,
+      "target_date": "2026-12-27",
+      "distance_to_namo_m": -3.590577974515826,
+      "namo_m": 9.85,
+      "data_kind": "modeled_not_observed"
+    },
+    "h3": {
+      "q10": 3.1184775832960083,
+      "q50": 5.64305590443961,
+      "q90": 8.931319823698129,
+      "target_date": "2026-12-29",
+      "distance_to_namo_m": -4.20694409556039,
+      "namo_m": 9.85,
+      "data_kind": "modeled_not_observed"
+    },
+    "h7": {
+      "q10": 2.0062986535238325,
+      "q50": 3.291498827527689,
+      "q90": 5.726600395234858,
+      "target_date": "2027-01-02",
+      "distance_to_namo_m": -6.558501172472311,
+      "namo_m": 9.85,
+      "data_kind": "modeled_not_observed"
+    }
+  },
+  "disclaimer": "Pronóstico modelado, no es una observación ni un aviso oficial. Consulte el semáforo oficial de IPCET."
+}
